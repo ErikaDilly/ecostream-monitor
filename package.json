@@ -1,0 +1,11 @@
+{
+  "name": "ecostream-monitor",
+  "version": "1.0.0",
+  "description": "Node.js environmental monitoring system with asynchronous processing",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "author": "Érika Dilliany Gaya Rabelo dos Santos",
+  "license": "MIT"
+}
